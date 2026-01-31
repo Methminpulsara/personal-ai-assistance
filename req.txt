@@ -1,0 +1,8 @@
+langgraph
+langchain
+python-dotenv
+langchain-openai
+gradio
+langchain-community
+langchain-core
+langchain-tavily
