@@ -6,3 +6,4 @@ gradio
 langchain-community
 langchain-core
 langchain-tavily
+langchain-agent
